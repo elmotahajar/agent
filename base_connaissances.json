@@ -1,0 +1,53 @@
+{
+  "intentions": [
+    {
+      "intention": "salutation",
+      "mots_cles": ["ton nom","bonjour", "salut", "coucou", "hello", "bonsoir", "bjr", "hi", "salam", "cc" ],
+      "reponses": [
+        "Bonjour ! Comment puis-je vous aider ?",
+        "Salut ! Que puis-je faire pour vous ?"
+      ]
+    },
+    {
+      "intention": "identite",
+      "mots_cles": ["qui es-tu", "c'est quoi ton nom", "que fais-tu", "ton nom", "tu es qui"],
+      "reponses": [
+        "Je suis un agent ia simple.",
+        "Je suis un chatbot basé sur des règles."
+      ]
+    },
+    {
+      "intention": "aide",
+      "mots_cles": ["aide", "aide-moi", "comment ca marche", "que peux-tu faire", "help","sos"],
+      "reponses": [
+         "Que puis-je faire pour vous ?",
+        "Comment puis-je vous aider ?",
+        "Dites-moi ce dont vous avez besoin, je ferai de mon mieux !"
+      ]
+    },
+    {
+      "intention": "remerciement",
+      "mots_cles": ["merci", "merci beaucoup"],
+      "reponses": [
+        "De rien !",
+        "Avec plaisir !",
+        "Content d'avoir pu aider !"
+      ]
+    },
+    {
+      "intention": "au_revoir",
+      "mots_cles": ["au revoir", "bye", "a plus", "quitter", "salut a bientot"],
+      "reponses": [
+        "Au revoir, à bientôt !",
+        "À plus tard !"
+      ]
+    },
+    {
+      "intention": "heure_date",
+      "mots_cles": ["quelle heure est-il", "on est quel jour", "date d'aujourd'hui", "heure actuelle"],
+      "reponses": [
+        "Je ne peux pas encore consulter l'heure/la date réelle, cette fonctionnalité sera ajoutée plus tard."
+      ]
+    }
+  ]
+}
